@@ -39,14 +39,14 @@ p{margin:0}a{color:inherit}
 
 /* celular */
 .phone{justify-self:center;height:min(660px,calc(100svh - 80px));min-height:520px;aspect-ratio:9/19;border-radius:52px;padding:11px;background:linear-gradient(145deg,#3a4252,#11151d 40%,#2a313d);box-shadow:0 0 0 2px #0d1118,0 40px 90px rgba(0,0,0,.6),0 0 120px rgba(37,211,102,.12);position:relative;transform:rotate(-3deg)}
-.screen{height:100%;border-radius:42px;overflow:hidden;background:#0b141a;display:flex;flex-direction:column;position:relative}
+.screen{height:100%;min-height:0;border-radius:42px;overflow:hidden;background:#0b141a;display:flex;flex-direction:column;position:relative}
 .island{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:96px;height:28px;border-radius:20px;background:#000;z-index:3}
 .status{display:flex;justify-content:space-between;padding:14px 26px 4px;font-size:12px;font-weight:700;color:#e9edef;background:#1f2c34}
 .wahead{display:flex;align-items:center;gap:10px;padding:8px 12px 10px;background:#1f2c34;color:#e9edef;position:relative;z-index:2}
 .wahead .av{width:36px;height:36px;border-radius:50%;object-fit:cover;flex:none}
 .wahead b{display:block;font-size:14px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .wahead small{display:block;font-size:11px;color:#8696a0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.chat{flex:1;overflow:hidden;position:relative;background:#0b141a radial-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/14px 14px}
+.chat{flex:1 1 0;min-height:0;overflow:hidden;position:relative;background:#0b141a radial-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/14px 14px}
 .feed{display:flex;flex-direction:column;gap:10px;padding:10px;animation:roll 26s linear infinite}
 @keyframes roll{to{transform:translateY(-50%)}}
 .phone:hover .feed{animation-play-state:paused}
@@ -60,7 +60,7 @@ p{margin:0}a{color:inherit}
 .msg .lk{color:#53bdeb;text-decoration:underline}
 .msg time{display:block;text-align:right;font-size:10px;color:#8696a0;padding-right:2px}
 .chat::after{content:"";position:absolute;left:0;right:0;bottom:0;height:60px;background:linear-gradient(transparent,#0b141a);pointer-events:none}
-.foot{background:#1f2c34;color:#8696a0;font-size:11px;text-align:center;padding:10px 10px 18px}
+.foot{flex:none;background:#1f2c34;color:#8696a0;font-size:11px;text-align:center;padding:10px 10px 18px}
 
 /* chamada */
 .copy{text-align:center;display:flex;flex-direction:column;align-items:center}
@@ -105,7 +105,7 @@ footer p{max-width:52em;margin:0 auto}
 @media(max-width:860px){
   .in{grid-template-columns:minmax(0,1fr)}
   .copy{order:-1}
-  .phone{height:auto;min-height:0;width:min(290px,78vw);transform:none}
+  .phone{--pw:min(290px,78vw);width:var(--pw);height:calc(var(--pw) * 19 / 9);min-height:0;aspect-ratio:auto;transform:none}
   .hero{padding-top:36px}
 }
 @media(max-width:480px){.cta{width:100%;padding:0 20px;font-size:18px}.pill{font-size:13px}}
