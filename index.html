@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Achadinhos de Corrida 🏃</title>
-<meta name="claude:search" content="Landing page escura de um grupo de WhatsApp com ofertas de esporte do Mercado Livre para corrida, caminhada e academia. Mostra um celular com a conversa do grupo rolando ofertas de tênis, whey, meias e óculos, um título grande e um botão verde de entrar no grupo, com perguntas frequentes abaixo.">
+<meta name="claude:search" content="Landing page escura de um grupo de WhatsApp com ofertas de esporte do Mercado Livre para corrida, caminhada e academia. Mostra um celular com a conversa do grupo rolando ofertas reais de tênis, gel, meias e óculos com fotos dos produtos, um título grande e um botão verde de entrar no grupo, com perguntas frequentes abaixo.">
 <meta name="description" content="Grupo gratuito no WhatsApp com as melhores ofertas e cupons do Mercado Livre para corrida, caminhada e academia.">
 <meta name="theme-color" content="#050b18">
 <meta property="og:type" content="website">
@@ -51,8 +51,8 @@ p{margin:0}a{color:inherit}
 .phone:hover .feed{animation-play-state:paused}
 .msg{background:#1f2c34;border-radius:2px 10px 10px 10px;padding:6px 6px 4px;width:86%;color:#e9edef;font-size:12.5px;line-height:1.4}
 .msg .who{color:#53bdeb;font-weight:700;font-size:11.5px;padding:0 4px 4px}
-.msg .pic{border-radius:7px;height:132px;display:grid;place-items:center;margin-bottom:6px}
-.msg .pic svg{width:72%;height:auto;max-height:110px}
+.msg .pic{border-radius:7px;height:150px;margin-bottom:6px;background:#fff;overflow:hidden}
+.msg .pic img{width:100%;height:100%;object-fit:contain;display:block}
 .msg .t{padding:0 4px}
 .msg .old{color:#8696a0;text-decoration:line-through}
 .msg .new{font-weight:800}
@@ -169,24 +169,15 @@ footer p{max-width:52em;margin:0 auto}
   for (const el of document.querySelectorAll('[data-nome]')) el.textContent = GRUPO.nome;
   for (const a of document.querySelectorAll('[data-link]')) a.href = GRUPO.link;
 
-  const art = {
-    tenis: '<svg viewBox="0 0 120 70"><path d="M8 52c0-10 6-22 16-26l10 10 14-4 8 10 28 6c12 3 20 8 26 18v4H8z" fill="#fff"/><path d="M8 52h102v6c0 3-2 5-5 5H13c-3 0-5-2-5-5z" fill="#ff5a2c"/><path d="M38 40l5-3M46 44l5-3M54 48l5-3" stroke="#1a2440" stroke-width="3" stroke-linecap="round"/><path d="M24 26c4 8 12 12 22 10" stroke="#3d7bff" stroke-width="4" fill="none" stroke-linecap="round"/></svg>',
-    whey: '<svg viewBox="0 0 80 90"><rect x="14" y="20" width="52" height="64" rx="10" fill="#fff"/><rect x="18" y="6" width="44" height="16" rx="5" fill="#1a2440"/><rect x="14" y="40" width="52" height="24" fill="#3d7bff"/><path d="M28 52h24" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>',
-    meia: '<svg viewBox="0 0 110 80"><g><path d="M14 6h22v34l14 11a9 9 0 0 1-11 14L18 52a10 10 0 0 1-4-8z" fill="#fff"/><path d="M14 13h22M14 19h22" stroke="#ff5a2c" stroke-width="3"/></g><g transform="translate(40 4)"><path d="M14 6h22v34l14 11a9 9 0 0 1-11 14L18 52a10 10 0 0 1-4-8z" fill="#c6ff3d"/><path d="M14 13h22M14 19h22" stroke="#1a2440" stroke-width="3"/></g></svg>',
-    oculos: '<svg viewBox="0 0 120 50"><defs><linearGradient id="lg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#38d6ff"/><stop offset="1" stop-color="#7a3dff"/></linearGradient></defs><path d="M4 14c20-6 92-6 112 0" stroke="#1a2440" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M10 14h44c0 16-6 26-22 26S10 30 10 14zM66 14h44c0 16-6 26-22 26S66 30 66 14z" fill="url(#lg)"/></svg>',
-    relogio: '<svg viewBox="0 0 70 100"><rect x="20" y="2" width="30" height="96" rx="8" fill="#1a2440"/><rect x="10" y="26" width="50" height="48" rx="14" fill="#fff"/><rect x="15" y="31" width="40" height="38" rx="10" fill="#0b141a"/><path d="M21 52h7l3-8 5 14 3-6h10" stroke="#c6ff3d" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>',
-    creatina: '<svg viewBox="0 0 70 90"><rect x="12" y="18" width="46" height="66" rx="8" fill="#ff5a2c"/><rect x="16" y="6" width="38" height="14" rx="4" fill="#fff"/><rect x="12" y="38" width="46" height="22" fill="#fff"/><path d="M24 49h22" stroke="#ff5a2c" stroke-width="5" stroke-linecap="round"/></svg>'
-  };
   const ofertas = [
-    ['tenis', '#ffd2c2', 'Tênis de corrida amortecido', '499,90', '279,90', '07:12'],
-    ['whey', '#cfe0ff', 'Whey protein 900g', '149,90', '89,90', '08:05'],
-    ['meia', '#e7ffc0', 'Kit 3 pares de meia de corrida', '89,90', '49,90', '09:31'],
-    ['oculos', '#d3f4ff', 'Óculos esportivo com proteção UV', '159,90', '79,90', '11:18'],
-    ['relogio', '#e3e8f5', 'Relógio GPS para corrida', '1.299,00', '849,00', '12:40'],
-    ['creatina', '#ffe1d6', 'Creatina monohidratada 300g', '119,90', '64,90', '14:02']
+    ['685397-MLB118913479289_102026-O-tnis-fila-masculino-racer-comet-2-esportivo-corrida-treino', '🏃 Tênis Fila Racer Comet 2', '399', '185,72 no Pix', '53% OFF', 'meli.la/1Z5F5sA', '06:30'],
+    ['686734-MLB83505514316_042025-O-tnis-adidas-run-70-masculino-corrida-casual-versatil-leve', '🏃 Tênis adidas Run 70', '499,99', '304', '39% OFF', 'meli.la/2uUMSA6', '12:00'],
+    ['761165-MLA95500778262_102025-O', '⚡ BT Gel Dobro, caixa com 10', '89,90', '49,90', '44% OFF', 'meli.la/2WRzMKP', '15:00'],
+    ['941747-MLB106266110561_012026-O-meia-puma-poliamida-esportiva-corrida-dry-academia-soquete', '🧦 Meia Puma Esportiva Dry', '39,90', '23,99', '39% OFF', 'meli.la/1SkM9aq', '19:00'],
+    ['711342-MLB121052527089_112026-O-kit-2-movement-oculos-de-sol-para-corrida-e-ciclismo', '🕶️ Kit 2 Óculos Movement', '199', '140,11', '29% OFF', 'meli.la/21ky8bu', '21:00']
   ];
-  const card = ([k, bg, t, de, por, h]) =>
-    `<div class="msg"><div class="who">Achadinhos</div><div class="pic" style="background:${bg}">${art[k]}</div><div class="t">${t}<br><span class="old">R$ ${de}</span> por <span class="new">R$ ${por}</span><br>🔥 Corre que acaba!<br><span class="lk">mercadolivre.com/sec/…</span></div><time>${h}</time></div>`;
+  const card = ([img, t, de, por, off, lk, h]) =>
+    `<div class="msg"><div class="who">Achadinhos</div><div class="pic"><img src="https://http2.mlstatic.com/D_NQ_NP_${img}.webp" alt="" loading="eager" decoding="async"></div><div class="t"><b>${t}</b><br><span class="old">De R$ ${de}</span><br>🔥 <span class="new">Por R$ ${por}</span> (${off})<br>🚚 Frete grátis<br><span class="lk">${lk}</span></div><time>${h}</time></div>`;
   const html = ofertas.map(card).join('');
   document.getElementById('feed').innerHTML = html + html;
 }
