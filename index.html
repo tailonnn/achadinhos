@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Achadinhos de Corrida 🏃</title>
-<meta name="claude:search" content="Landing page escura de um grupo de WhatsApp com ofertas de esporte do Mercado Livre para corrida, caminhada e academia. Mostra um celular com a conversa do grupo rolando ofertas reais de tênis, gel, meias e óculos com fotos dos produtos, um título grande e um botão verde de entrar no grupo, com perguntas frequentes abaixo.">
+<meta name="claude:search" content="Landing page escura de um grupo de WhatsApp com ofertas de esporte do Mercado Livre para corrida, caminhada e academia. Mostra um celular com a conversa do grupo rolando ofertas reais de tênis, gel, meias e óculos com fotos dos produtos, um título grande e um botão verde de entrar no grupo, e abaixo uma chamada persuasiva sobre descontos com três vantagens e outro botão.">
 <meta name="description" content="Grupo gratuito no WhatsApp com as melhores ofertas e cupons do Mercado Livre para corrida, caminhada e academia.">
 <meta name="theme-color" content="#050b18">
 <meta property="og:type" content="website">
@@ -15,6 +15,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="grupo.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2325d366'/%3E%3Cpath d='M9 22l4-8 4 3 6-9' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,7 +43,7 @@ p{margin:0}a{color:inherit}
 .island{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:96px;height:28px;border-radius:20px;background:#000;z-index:3}
 .status{display:flex;justify-content:space-between;padding:14px 26px 4px;font-size:12px;font-weight:700;color:#e9edef;background:#1f2c34}
 .wahead{display:flex;align-items:center;gap:10px;padding:8px 12px 10px;background:#1f2c34;color:#e9edef;position:relative;z-index:2}
-.wahead .av{width:36px;height:36px;border-radius:50%;background:var(--wa);display:grid;place-items:center;flex:none}
+.wahead .av{width:36px;height:36px;border-radius:50%;object-fit:cover;flex:none}
 .wahead b{display:block;font-size:14px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .wahead small{display:block;font-size:11px;color:#8696a0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .chat{flex:1;overflow:hidden;position:relative;background:#0b141a radial-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/14px 14px}
@@ -82,18 +83,21 @@ h1 .g{display:block;background:linear-gradient(90deg,var(--lime),var(--cyan));-w
 .cats{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:26px}
 .cats span{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);font-size:14px;font-weight:600;color:#dbe2ee}
 
-/* perguntas */
-.faq{padding:clamp(64px,9vw,110px) max(5vw,18px);background:var(--bg2);border-top:1px solid var(--line)}
-.faq .w{max-width:760px;margin:0 auto}
-.faq h2{font:900 clamp(38px,5vw,56px)/1 "Saira Condensed",sans-serif;text-transform:uppercase;text-align:center;margin:0 0 36px}
-details{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:14px;margin-bottom:10px}
-summary{cursor:pointer;min-height:62px;padding:0 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:700;font-size:17px;list-style:none}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"";flex:none;width:14px;height:14px;background:linear-gradient(var(--wa) 0 0) center/14px 2px no-repeat,linear-gradient(var(--wa) 0 0) center/2px 14px no-repeat;transition:transform .2s}
-details[open] summary::after{transform:rotate(45deg)}
-summary:focus-visible{outline:2px solid var(--wa);outline-offset:2px;border-radius:14px}
-details p{padding:0 20px 20px;color:var(--muted)}
-.again{text-align:center;margin-top:44px}
+/* chamada final */
+.why{padding:clamp(72px,10vw,130px) max(5vw,18px);background:radial-gradient(ellipse 70% 60% at 50% 0%,rgba(37,211,102,.14),transparent 70%),var(--bg2);border-top:1px solid var(--line);text-align:center}
+.why .w{max-width:980px;margin:0 auto;display:flex;flex-direction:column;align-items:center}
+.kick{display:inline-block;padding:8px 16px;border-radius:999px;background:rgba(198,255,61,.1);border:1px solid rgba(198,255,61,.35);color:var(--lime);font-weight:700;font-size:14px}
+.why h2{font:900 clamp(48px,7.5vw,96px)/.92 "Saira Condensed",sans-serif;text-transform:uppercase;margin:22px 0 0;text-wrap:balance}
+.why h2 .g{display:block;background:linear-gradient(90deg,var(--lime),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead2{font-size:clamp(17px,1.8vw,21px);color:#c7d0de;max-width:36em;margin:24px 0 48px}
+.lead2 b{color:#fff}
+.perks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;width:100%;margin-bottom:48px;text-align:left}
+.perks div{padding:26px 24px;border-radius:18px;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.1)}
+.perks span{font-size:30px;display:block;margin-bottom:12px}
+.perks h3{margin:0 0 6px;font-size:19px}
+.perks p{color:var(--muted);font-size:15px}
+.fine{margin-top:18px;font-size:14px;color:var(--muted)}
+@media(max-width:760px){.perks{grid-template-columns:minmax(0,1fr)}}
 
 footer{padding:28px max(5vw,18px) 40px;text-align:center;font-size:13px;color:#6d7890;background:var(--bg2)}
 footer p{max-width:52em;margin:0 auto}
@@ -118,7 +122,7 @@ footer p{max-width:52em;margin:0 auto}
         <div class="island"></div>
         <div class="status"><span>7:42</span><span>5G</span></div>
         <div class="wahead">
-          <div class="av"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M5 18l5-9 4 4 5-8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <img class="av" src="grupo.jpg" alt="" width="36" height="36">
           <div><b data-nome>Achadinhos de Corrida 🏃</b><small>Ofertas de corrida, caminhada e academia</small></div>
         </div>
         <div class="chat"><div class="feed" id="feed"></div></div>
@@ -143,15 +147,18 @@ footer p{max-width:52em;margin:0 auto}
   </div>
 </section>
 
-<section class="faq">
+<section class="why">
   <div class="w">
-    <h2>Perguntas</h2>
-    <details><summary>Quanto custa?</summary><p>Nada. O grupo é gratuito.</p></details>
-    <details><summary>Vou receber muita mensagem?</summary><p>O grupo é só de ofertas, sem conversa paralela. Se preferir, silencie o grupo e confira quando quiser.</p></details>
-    <details><summary>A compra é feita com vocês?</summary><p>Não. Todo link leva ao Mercado Livre, e a compra, a entrega e as trocas seguem as regras da loja.</p></details>
-    <details><summary>Por que vocês divulgam essas ofertas?</summary><p>A gente vasculha o Mercado Livre todo dia atrás das melhores ofertas, com descontos e cupons promocionais de verdade, e manda direto no grupo. Assim você não precisa garimpar sozinho.</p></details>
-    <details><summary>Posso sair quando quiser?</summary><p>Pode. É só sair do grupo pelo próprio WhatsApp.</p></details>
-    <div class="again"><a class="cta" data-link href="#" target="_blank" rel="noopener">Entrar no grupo grátis</a></div>
+    <p class="kick">🔥 Todo dia tem oferta nova</p>
+    <h2>Pare de pagar caro<span class="g">pra treinar</span></h2>
+    <p class="lead2">A gente vasculha o Mercado Livre todos os dias atrás das promoções que valem a pena de verdade. Tênis, roupas, suplementos e acessórios com <b>descontos promocionais e cupons</b>, direto no seu WhatsApp. Você só escolhe e economiza.</p>
+    <div class="perks">
+      <div><span>💸</span><h3>Desconto de verdade</h3><p>Só entra oferta com preço abaixo do normal. Nada de promoção de mentira.</p></div>
+      <div><span>⚡</span><h3>Você fica sabendo primeiro</h3><p>Oferta boa acaba em horas. No grupo ela chega assim que aparece.</p></div>
+      <div><span>🎯</span><h3>Só esporte</h3><p>Corrida, caminhada e academia. Sem spam e sem conversa fora do assunto.</p></div>
+    </div>
+    <a class="cta" data-link href="#" target="_blank" rel="noopener">Quero entrar no grupo grátis</a>
+    <p class="fine">Leva 5 segundos. Sem custo, saia quando quiser.</p>
   </div>
 </section>
 </main>
